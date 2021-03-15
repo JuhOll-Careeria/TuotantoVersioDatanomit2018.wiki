@@ -17,18 +17,18 @@
 | 26.3.2021 | Perjantai | 12:00 | 14:00 |
 
 ### Viikko 13
-| Päivä | Viikonpäivä |	Alkaa |	Päättyy |
-| ----- | ----------- | ----- | ------- |
+| Päivä | Viikonpäivä |	Alkaa |	Päättyy | Muuta |
+| ----- | ----------- | ----- | ------- | ----- |
 | 29.3.2021 | Maanantai | 14:00 | 16:00 |
 | 30.3.2021 | Tiistai | 14:00 | 16:00 |
 | 31.3.2021 | Keskiviikko| 14:00 | 16:00 |
-| 1.4.2021 | Torstai| - | - |
-| 2.4.2021 | Perjantai | 12:00 | 14:00 |
+| 1.4.2021 | Torstai| 13:00 | 15:00 |
+| 2.4.2021 | Perjantai | - | - | Pitkäperjantai |
 
 ### Viikko 14
-| Päivä | Viikonpäivä |	Alkaa |	Päättyy |
-| ----- | ----------- | ----- | ------- |
-| 5.4.2021 | Maanantai | - | - |
+| Päivä | Viikonpäivä |	Alkaa |	Päättyy | Muuta |
+| ----- | ----------- | ----- | ------- |------ |
+| 5.4.2021 | Maanantai | - | - | Pääsiäispäivä |
 | 6.4.2021 | Tiistai | 14:00 | 16:00 |
 | 7.4.2021 | Keskiviikko| 14:00 | 16:00 |
 | 8.4.2021 | Torstai| - | - |
