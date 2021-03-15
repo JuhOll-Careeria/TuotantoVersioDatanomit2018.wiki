@@ -26,6 +26,7 @@ Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne k
 * High Concept Document
 * Competitive Analyysi
 * Core-loop
+* Luokkakaavio
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
 * Vertical Slice -buildi pelistä
