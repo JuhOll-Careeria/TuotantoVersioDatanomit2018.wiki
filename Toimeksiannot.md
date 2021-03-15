@@ -1,4 +1,4 @@
 ## Toimeksiannot
 
 * [Kasuaali Mobiilipeli](Toimeksianto01)
-* [L.U.L](Toimeksianto02)
+* [Last Underground Legends](Toimeksianto02)
