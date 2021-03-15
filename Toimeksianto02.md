@@ -1,4 +1,4 @@
-# Omega: Last Underground Legends / Omega: L.U.L.
+# Last Underground Legends
 
 Suosittu ryhmänkoko: 2-4
 
