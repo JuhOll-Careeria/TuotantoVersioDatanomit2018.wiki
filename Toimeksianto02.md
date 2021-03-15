@@ -10,7 +10,7 @@ Asiakas on aina unelmoinut pelien kehittämisestä, mutta ei itse kykene niitä 
 
 Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne kiristyy ja eri sivilisaatioiden välille syntyy isoja ongelmia. Jokaisella sivilisaatiolla on omat johtajat, jotka ovat pitäneet huolta kansasta satoja vuosia, nämä johtajat ovat legendoja (Legends).
 
-**Pelin-idea**: 2D PvP taistelu-peli, jossa eri pelaajat kontrolloivat eri "legendoja" eri sivilisaatioilta, jokaisella legendalla on omat taidot (skillit) joita he käyttävät taistelussa. 
+**Pelin-idea**: 2D PvP taistelu-peli, jossa eri pelaajat kontrolloivat eri "legendoja" eri sivilisaatioilta, jokaisella legendalla on omat taidot (skillit) joita he käyttävät taistelussa. Samankaltaisia pelejä ovat Brawlhalla & League of Legends (2D:nä)
 
 ## Asiakkaan Vaatimukset
 
@@ -18,11 +18,11 @@ Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne k
 * Vapaasti valittavat yksinkertaiset pelimekaniikat & ominaisuudet.
    * Ideat täytyy suunnitella ja kirjata loogisesti, jotta ne voidaan esitellä asiakkaalle
    * Tip: Oleta, että asiakas ei ole pelaaja, joten selitä/myy mekaniikat tarkasti
-* Toimiva analytiikka
-* Toimivat & loogiset mainokset
+* Analytiikka
+* Kaksinpeli mahdollisuus
+  * Local/Splitscreen PvP ja/tai Online PvP
 * High Concept Document
 * Competitive Analyysi
-* SWOT Analyysi
 * Core-loop
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
