@@ -1,5 +1,7 @@
 Welcome to the TuotantoVersioDatanomit2018 wiki!
 
+![](https://raw.githubusercontent.com/JuhOll-Careeria/TuotantoVersioDatanomit2018/main/images/Ty%C3%B6skentely_Projektity%C3%B6.png)
+
 ## Toimeksiannot
 
 Tuotantoversiota varten valitaan toimeksianto. Toimeksiantoja on useita mistä valita ja ne eroavat eri tavoilla toisistaan. Tietyissä toimeksiannoissa voi olla tärkeitä vaatimuksia/ominaisuuksia, jotka täytyy toteuttaa!
