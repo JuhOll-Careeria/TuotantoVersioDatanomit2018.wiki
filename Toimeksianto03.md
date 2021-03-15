@@ -1,28 +1,23 @@
-# Mystery Murder
+# The Investigator
 
 Suosittu ryhmänkoko: 1-3
 
 ## Asiakkaan kuvaus tarpeista
 
-Asiakas on aina unelmoinut pelien kehittämisestä, mutta ei itse kykene niitä kehittämään. Asiakkaalla on ollut vuosia mielessä tietty peli, jonka haluaisi kehittää, mutta ei ikinä ole ollut tarpeeksi aikaa eikä rahaa työstää sitä. Hän on vakuuttunut teidän tiimin portfolioon ja aiempiin peleihin, joten hän on varma, että te olisitte paras tiimi joka voisi suunnitella ja kehittää kyseisen pelin!
+Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä, jonka haluaa julkaista EpicO Games ja Steäm kauppapaikkoihin. 
 
-**Pelin tarina**: Peli asettuu futuristiseen, post apokalyptiseen maailmaan. Maailma on tuhoutunut laajan lämpöaallon takia, joka on hävittänyt 98% väestöstä ja eläimistä. Jäljelle jääneet ihmiset ovat asettuneet napapiirin alueelle asumaan maan alle, jossa on vielä siedettävät lämpötilat, jossa ihmiset voivat elää. Ihmiset ovat asuneet maan alla napapiirin alueella satoja vuosia ja ovat luoneet oman sivilisaation. Nyt on vihdoin tullut aika nousta maan pinnalle tarkastamaan tilanne. 
+**Pelin idea**: Pelaaja kontrolloi hahmoa nimeltä Jean Paul, joka on tunnettu rikostutkija. Pelille ei ole vielä keksitty paikkaa tai aikaa, joten kehittäjätiimi voi sen vapaasti valita. Rikostutkija tutkii eri taloissa tiettyä rikosta, tyypillisesti murhaa, mutta peliin tulee ensimmäisellä kentällä pieni käänne: Kyse ei ole normaalista rikoksesta, vaan paranormaalista rikoksesta. 
 
-Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne kiristyy ja eri sivilisaatioiden välille syntyy isoja ongelmia. Jokaisella sivilisaatiolla on omat johtajat, jotka ovat pitäneet huolta kansasta satoja vuosia, nämä johtajat ovat legendoja (Legends).
-
-**Pelin-idea**: 2D PvP taistelu-peli, jossa eri pelaajat kontrolloivat eri "legendoja" eri sivilisaatioilta, jokaisella legendalla on omat taidot (skillit) joita he käyttävät taistelussa. Samankaltaisia pelejä ovat Brawlhalla & League of Legends (2D:nä)
+3D ensimmäisen persoonan seikkailu peli, jossa päämekaniikat keskittyvät enemmän tarkkaavaisuuteen ja pulmiin/arvoituksiin. 
 
 ## Asiakkaan Vaatimukset
 
-* PC - 2D peli
+* PC - 3D peli
 * Pelimekaniikat ja toiminnot peli-idean / tarinan perusteella
-  * Multiplayer only
-  * PvP ominaisuudet
-  * Skilli systeemi
-  * Botit ovat bonusta!
+  * First Person Perspective
+  * Puzzle Solver
+  * Paranormal Activity
 * Analytiikka
-* Kaksinpeli mahdollisuus
-  * Local/Splitscreen PvP ja/tai Online PvP
 * High Concept Document
 * Competitive Analyysi
 * Core-loop
