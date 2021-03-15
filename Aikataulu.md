@@ -53,10 +53,10 @@
 | 23.4.2021 | Perjantai | 9:00 | 11:00 |
 
 ### Viikko 17
-| Päivä | Viikonpäivä |	Alkaa |	Päättyy |
-| ----- | ----------- | ----- | ------- |
+| Päivä | Viikonpäivä |	Alkaa |	Päättyy | Info | 
+| ----- | ----------- | ----- | ------- | ----- |
 | 19.4.2021 | Maanantai | 9:00 | 11:00 |
 | 20.4.2021 | Tiistai | 9:00 | 11:00 |
 | 21.4.2021 | Keskiviikko| 9:00 | 11:00 |
-| 22.4.2021 | Torstai| - | - |
-| 23.4.2021 | Perjantai | - | - |
+| 22.4.2021 | Torstai| - | - | Näytöt |
+| 23.4.2021 | Perjantai | - | - | Näytöt |
