@@ -14,10 +14,12 @@ Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne k
 
 ## Asiakkaan Vaatimukset
 
-* Casual -genren mobiilipeli
-* Vapaasti valittavat yksinkertaiset pelimekaniikat & ominaisuudet.
-   * Ideat täytyy suunnitella ja kirjata loogisesti, jotta ne voidaan esitellä asiakkaalle
-   * Tip: Oleta, että asiakas ei ole pelaaja, joten selitä/myy mekaniikat tarkasti
+* PC - 2D peli
+* Pelimekaniikat ja toiminnot peli-idean / tarinan perusteella
+  * Multiplayer only
+  * PvP ominaisuudet
+  * Skilli systeemi
+  * Botit ovat bonusta!
 * Analytiikka
 * Kaksinpeli mahdollisuus
   * Local/Splitscreen PvP ja/tai Online PvP
