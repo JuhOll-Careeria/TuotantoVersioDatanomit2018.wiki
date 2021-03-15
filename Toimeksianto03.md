@@ -4,7 +4,7 @@ Suosittu ryhmänkoko: 1-3
 
 ## Asiakkaan kuvaus tarpeista
 
-Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä, jonka haluaa julkaista EpicO Games ja Steäm kauppapaikkoihin. 
+Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä, jonka haluaa julkaista EpicO Games ja Steäm kauppapaikkoihin.
 
 **Pelin idea**: Pelaaja kontrolloi hahmoa nimeltä Jean Paul, joka on tunnettu rikostutkija. Pelille ei ole vielä keksitty paikkaa tai aikaa, joten kehittäjätiimi voi sen vapaasti valita. Rikostutkija tutkii eri taloissa tiettyä rikosta, tyypillisesti murhaa, mutta peliin tulee ensimmäisellä kentällä pieni käänne: Kyse ei ole normaalista rikoksesta, vaan paranormaalista rikoksesta. 
 
