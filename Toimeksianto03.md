@@ -1,6 +1,6 @@
 # The Investigator
 
-Suosittu ryhmänkoko: 1-3
+Suosittu ryhmänkoko: 1-4
 
 ## Asiakkaan kuvaus tarpeista
 
