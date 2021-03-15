@@ -1,4 +1,4 @@
-# Tuotteen / Projektin nimi
+# Kasuaali Peli
 
 Suosittu ryhmänkoko: 1-2
 
@@ -14,10 +14,12 @@ Asiakas toivoo, että suunnittelisit & kehittäisit pelistä toimivan prototyypi
 * Vapaasti valittavat yksinkertaiset pelimekaniikat & ominaisuudet.
    * Ideat täytyy suunnitella ja kirjata loogisesti, jotta ne voidaan esitellä asiakkaalle
    * Tip: Oleta, että asiakas ei ole pelaaja, joten selitä/myy mekaniikat tarkasti
+* Toimiva analytiikka
+* Toimivat & loogiset mainokset
 * High Concept Document
 * Competitive Analyysi
 * SWOT Analyysi
 * Core-loop
-* Prototype -buildi pelistä
+* Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
 * Vertical Slice -buildi pelistä
