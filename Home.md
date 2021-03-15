@@ -1,6 +1,6 @@
 Welcome to the TuotantoVersioDatanomit2018 wiki!
 
-![](https://raw.githubusercontent.com/JuhOll-Careeria/TuotantoVersioDatanomit2018/main/images/Ty%C3%B6skentely_Projektity%C3%B6.png)
+![[Linkki Isompaan kuvaan](https://raw.githubusercontent.com/JuhOll-Careeria/TuotantoVersioDatanomit2018/main/images/Ty%C3%B6skentely_Projektity%C3%B6.png)](https://raw.githubusercontent.com/JuhOll-Careeria/TuotantoVersioDatanomit2018/main/images/Ty%C3%B6skentely_Projektity%C3%B6.png)
 
 ## Toimeksiannot
 
