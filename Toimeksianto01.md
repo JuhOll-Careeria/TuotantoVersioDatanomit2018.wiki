@@ -18,7 +18,6 @@ Asiakas toivoo, että suunnittelisit & kehittäisit pelistä toimivan prototyypi
 * Toimivat & loogiset mainokset
 * High Concept Document
 * Competitive Analyysi
-* SWOT Analyysi
 * Core-loop
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
