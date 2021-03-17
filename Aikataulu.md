@@ -35,12 +35,12 @@
 | 9.4.2021 | Perjantai | 12:00 | 14:00 |
 
 ### Viikko 15
-| Päivä | Viikonpäivä |	Alkaa |	Päättyy |
-| ----- | ----------- | ----- | ------- |
+| Päivä | Viikonpäivä |	Alkaa |	Päättyy | Muuta |
+| ----- | ----------- | ----- | ------- | ----- |
 | 12.4.2021 | Maanantai | 12:00 | 14:00 |
 | 13.4.2021 | Tiistai | 12:00 | 14:00 |
 | 14.4.2021 | Keskiviikko| 12:00 | 14:00 |
-| 15.4.2021 | Torstai| 12:00 | 14:00 |
+| 15.4.2021 | Torstai| - | - | Ei tapaamista |
 | 16.4.2021 | Perjantai | 9:00 | 11:00 |
 
 ### Viikko 16
