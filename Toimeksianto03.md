@@ -19,7 +19,6 @@ Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä
   * Paranormal Activity
 * Analytiikka
 * High Concept Document
-* Competitive Analyysi
 * Core-loop
 * Luokkakaavio
 * Prototyyppi -buildi pelistä
