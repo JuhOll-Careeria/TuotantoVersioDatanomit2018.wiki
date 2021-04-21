@@ -24,7 +24,6 @@ Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne k
 * Kaksinpeli mahdollisuus
   * Local/Splitscreen PvP ja/tai Online PvP
 * High Concept Document
-* Competitive Analyysi
 * Core-loop
 * Luokkakaavio
 * Prototyyppi -buildi pelistä
