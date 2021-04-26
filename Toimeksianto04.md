@@ -16,10 +16,9 @@ Pelaaja pelaa jollain eläimellä, jonka voi halutessaan valita itse! Pelissä v
 * Pelimekaniikat ja toiminnot peli-idean perusteella
   * Open world.
   * Hauskat mekaniikat / ominaisuudet
-* Analytiikka
 * High Concept Document
 * Core-loop
-* Luokkakaavio
+* Luokkakaavio tai Käyttötapauskaavio
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
 * Vertical Slice -buildi pelistä
