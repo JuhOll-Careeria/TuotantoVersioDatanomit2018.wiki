@@ -17,7 +17,6 @@ Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä
   * First Person Perspective
   * Puzzle Solver
   * Paranormal Activity
-* Analytiikka Suunitelma
 * High Concept Document
 * Core-loop
 * Luokkakaavio
