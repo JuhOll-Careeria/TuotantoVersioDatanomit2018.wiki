@@ -18,8 +18,7 @@ Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä
   * Puzzle Solver
   * Paranormal Activity
 * High Concept Document
-* Core-loop
-* Luokkakaavio
+* Core-loop / Luokkakaavio / Käyttötapauskaavio
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
 * Vertical Slice -buildi pelistä
